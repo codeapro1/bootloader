@@ -1,0 +1,18 @@
+{
+  "workspace": {
+    "path": "${workspaceFolder}\\Project.eww"
+  },
+  "workspaces": {
+    "${workspaceFolder}\\Project.eww": {
+      "configs": {
+        "${workspaceFolder}\\bootloader.ewp": "bootloader"
+      },
+      "selected": {
+        "path": "${workspaceFolder}\\bootloader.ewp"
+      }
+    }
+  },
+  "workbench": {
+    "path": "C:\\Program Files\\IAR Systems\\Embedded Workbench 9.2"
+  }
+}

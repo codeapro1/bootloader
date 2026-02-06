@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<userOverrides>
+    <override>
+        <path>D:\iar_projects\bootloader_bs\bootloader\Core\Inc\bootloader.h</path>
+        <encoding>UTF-8</encoding>
+    </override>
+    <override>
+        <path>D:\iar_projects\bootloader_bs\bootloader\Core\Src\bootloader.c</path>
+        <encoding>UTF-8</encoding>
+    </override>
+</userOverrides>

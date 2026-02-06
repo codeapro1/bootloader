@@ -1,0 +1,29 @@
+#ifndef __BOOTLOADER_H__
+#define __BOOTLOADER_H__
+
+#include <stdint.h>
+
+#define APP_START_ADDR 0x08002000u /* 0x08000800u */
+
+#define MCU_FLASH_BASE 0x08000000u
+#define MCU_FLASH_SIZE (256u * 1024u)
+#define MCU_FLASH_END  ((MCU_FLASH_BASE + MCU_FLASH_SIZE) - (2048u))
+
+#define STM32F1_PAGE_SIZE 2048u
+
+#define W25Q_TOTAL_SIZE     (16u * 1024u * 1024u)
+#define W25Q_SECTOR_SIZE    4096u
+#define FW_REGION_SIZE      (256u * 1024u)
+
+#define FW_BASE_ADDR        (W25Q_TOTAL_SIZE - FW_REGION_SIZE)      /* 0x0FC0000 */
+#define META_BASE_ADDR      (FW_BASE_ADDR - W25Q_SECTOR_SIZE)       /* 0x0FBF000 */
+#define BITMAP_BASE_ADDR    (META_BASE_ADDR - W25Q_SECTOR_SIZE)     /* 0x0FBE000 */
+
+
+#define APPLIED_MARKER_ADDR (BITMAP_BASE_ADDR + (W25Q_SECTOR_SIZE - 1u))
+
+#define FWSTORE_META_MAGIC  0x46575550u 
+
+void boot_main(void);
+
+#endif

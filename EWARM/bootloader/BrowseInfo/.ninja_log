@@ -1,0 +1,19 @@
+# ninja log v6
+135	251	7908835772377592	D:/iar_projects/bootloader_bs/bootloader/EWARM/bootloader/BrowseInfo/Src_9345438667183768884.dir/main.c.json	bd404ce28d1438b4
+600	721	7908835777034399	D:/iar_projects/bootloader_bs/bootloader/EWARM/bootloader/BrowseInfo/Src_7194546058173733607.dir/stm32f1xx_hal.c.json	28ae754150302f6b
+252	365	7908835773541718	D:/iar_projects/bootloader_bs/bootloader/EWARM/bootloader/BrowseInfo/Src_10453640462813471181.dir/stm32f1xx_hal_msp.c.json	20762c7605ebe712
+365	480	7908835774688778	D:/iar_projects/bootloader_bs/bootloader/EWARM/bootloader/BrowseInfo/Src_4418158440502777020.dir/stm32f1xx_it.c.json	e726691bb9339d2
+481	599	7908835775839908	D:/iar_projects/bootloader_bs/bootloader/EWARM/bootloader/BrowseInfo/Src_6596634332695065529.dir/system_stm32f1xx.c.json	2264739781113fe4
+944	1055	7908835780472423	D:/iar_projects/bootloader_bs/bootloader/EWARM/bootloader/BrowseInfo/Src_1434973802458417369.dir/stm32f1xx_hal_exti.c.json	4f9f9715e799dc4e
+832	944	7908835779355589	D:/iar_projects/bootloader_bs/bootloader/EWARM/bootloader/BrowseInfo/Src_9418967261776065146.dir/stm32f1xx_hal_dma.c.json	105c1350bf5d6bc5
+721	832	7908835778241736	D:/iar_projects/bootloader_bs/bootloader/EWARM/bootloader/BrowseInfo/Src_1481171258091028686.dir/stm32f1xx_hal_cortex.c.json	beca6698e37c8b40
+1056	1167	7908835781590127	D:/iar_projects/bootloader_bs/bootloader/EWARM/bootloader/BrowseInfo/Src_8522399284413268622.dir/stm32f1xx_hal_flash.c.json	fc496a4d34513a2e
+1168	1292	7908835782712966	D:/iar_projects/bootloader_bs/bootloader/EWARM/bootloader/BrowseInfo/Src_11304044701803077465.dir/stm32f1xx_hal_flash_ex.c.json	421157fb49d7f79
+1292	1402	7908835783947378	D:/iar_projects/bootloader_bs/bootloader/EWARM/bootloader/BrowseInfo/Src_9298500936648078987.dir/stm32f1xx_hal_gpio.c.json	c73b2209c38d4b41
+1403	1514	7908835785055242	D:/iar_projects/bootloader_bs/bootloader/EWARM/bootloader/BrowseInfo/Src_2667170478243439264.dir/stm32f1xx_hal_gpio_ex.c.json	84911667d7f42ddd
+1873	1986	7908835789758051	D:/iar_projects/bootloader_bs/bootloader/EWARM/bootloader/BrowseInfo/Src_976896627414228363.dir/stm32f1xx_hal_spi.c.json	88259d8bca78ef7c
+1514	1626	7908835786169629	D:/iar_projects/bootloader_bs/bootloader/EWARM/bootloader/BrowseInfo/Src_8094086371011482870.dir/stm32f1xx_hal_pwr.c.json	a23424cf6d1d973
+1626	1757	7908835787289620	D:/iar_projects/bootloader_bs/bootloader/EWARM/bootloader/BrowseInfo/Src_5763740417511805307.dir/stm32f1xx_hal_rcc.c.json	c2d48e75058afb98
+1757	1872	7908835788608772	D:/iar_projects/bootloader_bs/bootloader/EWARM/bootloader/BrowseInfo/Src_4156421304941073795.dir/stm32f1xx_hal_rcc_ex.c.json	b6df1dfa602e9b0d
+1987	2025	7908835790898646	D:/iar_projects/bootloader_bs/bootloader/EWARM/bootloader/compile_commands.json	68b4f90785a6f132
+14	134	7908835771171754	D:/iar_projects/bootloader_bs/bootloader/EWARM/bootloader/BrowseInfo/Src_5769924076017322037.dir/bootloader.c.json	4549bc5332d492b7
